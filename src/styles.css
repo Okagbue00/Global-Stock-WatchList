@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #0e1013;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Every clock, count and percentage. Tabular figures stop the digits
+   jittering sideways as they tick. */
+.mono {
+  font-family: 'JetBrains Mono', ui-monospace, 'SF Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The country list: the one place in the app that scrolls internally. */
+.mc-pane {
+  max-height: 366px;
+  overflow-y: auto;
+}
+
+.mc-pane::-webkit-scrollbar {
+  width: 9px;
+}
+
+.mc-pane::-webkit-scrollbar-thumb {
+  background: #2c333e;
+  border-radius: 5px;
+}
+
+/* Hover states need a real selector, so they live here rather than inline. */
+.mc-row:hover {
+  background: #1c222b !important;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #58a6ff;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
